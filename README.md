@@ -1,16 +1,24 @@
-## Hi there 👋
+# Olá! Eu sou Luca Soares 👋
 
-<!--
-**luca-soares/luca-soares** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Engenharia de Software  
+💻 Estudando Python e desenvolvimento de software  
+🚀 Explorando diferentes áreas da Tecnologia
 
-Here are some ideas to get you started:
+## Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Atualmente curso Engenharia de Software e estou desenvolvendo
+minhas habilidades por meio de estudos e projetos práticos.
+
+Tenho conhecimentos em Python, Git, GitHub, testes de software,
+automação e metodologias ágeis.
+
+## Atualmente estudando
+
+- Engenharia de Software
+- Python
+- Git e GitHub
+- Desenvolvimento de software
+
+## Contato
+
+[LinkedIn](www.linkedin.com/in/luca-soares-41b4a5377)
